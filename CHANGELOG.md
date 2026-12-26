@@ -1,3 +1,10 @@
+# [1.7.0](https://github.com/arian24b/pem/compare/v1.6.1...v1.7.0) (2026-12-26)
+
+
+### Features
+
+* release CLI refactor and docs updates ([393c33b](https://github.com/arian24b/pem/commit/393c33bad32299283795dca0522402b75e4c656d))
+
 ## [1.6.1](https://github.com/arian24b/pem/compare/v1.6.0...v1.6.1) (2026-10-12)
 
 # [1.6.0](https://github.com/arian24b/pem/compare/v1.5.1...v1.6.0) (2026-02-13)
